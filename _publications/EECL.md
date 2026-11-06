@@ -1,7 +1,7 @@
 ---
 layout: default
 title: 'Optimizing TD3 for 7-DOF Robotic Arm Grasping: Overcoming Suboptimality with Exploration-Enhanced Contrastive Learning'
-authors: <strong>Wen-Han Hsieh</strong>, Jen-Yuan Chang
+authors: <strong><a href="https://wen-hanhsieh.github.io/">Wen-Han Hsieh</a></strong>, <a href="https://pme.site.nthu.edu.tw/p/406-1308-74003,r4027.php?Lang=en">Jen-Yuan Chang</a>
 publication: 'International Conference on Knowledge Innovation and Invention (ICKII), 2024'
 year: 2024.08
 pdf: https://arxiv.org/pdf/2408.14009
