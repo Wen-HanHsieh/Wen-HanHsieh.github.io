@@ -4,6 +4,20 @@
       line-height: 1.2em;
       font-weight: bold;
     }
+    .pubauthors a {
+      color: var(--global-text-color);
+      text-decoration: none;
+      border-bottom: 1px dotted currentColor;
+    }
+    .pubauthors a:hover {
+      color: var(--global-hover-color);
+    }
+    html[data-theme='dark'] .pubauthors a {
+      color: #fff;
+    }
+    html[data-theme='dark'] .pubauthors a:hover {
+      color: var(--global-hover-color);
+    }
   </style>
   
   <div class="publications">

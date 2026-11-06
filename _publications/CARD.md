@@ -8,6 +8,6 @@ pdf: https://arxiv.org/pdf/2610.36539
 code: ''
 project_page: https://card-retargeting.github.io/
 youtube: ''
-image: assets/img/card_overview.jpg
+image: assets/img/card_demo.gif
 official_link: https://arxiv.org/abs/2610.36539
 ---
