@@ -58,9 +58,6 @@
     border: 0;
     object-fit: cover;
   }
-  .selected-publications .pub-preview--contain > img {
-    object-fit: contain;
-  }
   @media (max-width: 575.98px) {
     .selected-publications .pubitem {
       grid-template-columns: minmax(0, 1fr);
@@ -71,7 +68,7 @@
 
 <section class="publications selected-publications" aria-labelledby="selected-publications-heading">
   <h2 id="selected-publications-heading">Selected Publications</h2>
-  <p class="pub-credit">(*: Equal contribution. Co-first Author.)</p>
+  <p class="pub-credit">By default, * marks equal contribution (co-first authorship).</p>
 
   {% assign sticky_pubs = site.publications | where_exp: "item", "item.sticky" | sort: "year" | reverse %}
   {% assign non_sticky_pubs = site.publications | where_exp: "item", "item.sticky != true" | sort: "year" | reverse %}
@@ -88,6 +85,9 @@
           {% endif %}
         </h3>
         <div class="pubauthors">{{ pub.authors }}</div>
+        {% if pub.author_note %}
+          <div class="pub-credit">{{ pub.author_note | escape }}</div>
+        {% endif %}
         <div class="pubinfo">{{ pub.publication }}</div>
         <div class="pub-links">
           {% if pub.pdf and pub.pdf != '' %}
@@ -107,7 +107,7 @@
           <iframe src="https://www.youtube.com/embed/{{ pub.youtube | split: '=' | last }}" title="{{ pub.title | escape }}" loading="lazy" allowfullscreen></iframe>
         </div>
       {% elsif pub.image and pub.image != '' %}
-        <div class="pub-preview{% if pub.image_fit == 'contain' %} pub-preview--contain{% endif %}">
+        <div class="pub-preview">
           <img src="{{ pub.image }}" alt="{{ pub.image_alt | default: 'Publication image' | escape }}" loading="lazy" decoding="async">
         </div>
       {% endif %}

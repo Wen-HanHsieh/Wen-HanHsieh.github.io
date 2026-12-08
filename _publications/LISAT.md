@@ -8,6 +8,7 @@ pdf: https://arxiv.org/pdf/2505.02829
 code: https://github.com/lisat-bair/LISAt_code
 project_page: https://lisat-bair.github.io/LISAt/
 youtube: ''
-image: assets/img/lisat_teaser.jpg
+image: assets/img/lisat_segmentation_preview.webp
+image_alt: A satellite view of a damaged building beside the same scene with the LISAt segmentation mask in red.
 official_link: https://arxiv.org/abs/2505.02829
 ---

@@ -8,7 +8,7 @@ pdf: https://arxiv.org/pdf/2510.18751
 code: ''
 project_page: https://patterson0128.github.io/hab.github.io/
 youtube: ''
-image: assets/img/seg_the_hab_teaser.webp
-image_fit: contain
+image: assets/img/seg_the_hab_preview.webp
+image_alt: A satellite view of a waterway beside the same scene with the predicted algal bloom mask in red.
 official_link: https://www.climatechange.ai/papers/neurips2025/91
 ---
