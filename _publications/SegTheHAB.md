@@ -9,5 +9,6 @@ code: ''
 project_page: https://patterson0128.github.io/hab.github.io/
 youtube: ''
 image: assets/img/seg_the_hab_teaser.webp
+image_fit: contain
 official_link: https://www.climatechange.ai/papers/neurips2025/91
 ---

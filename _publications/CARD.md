@@ -9,5 +9,6 @@ code: ''
 project_page: https://card-retargeting.github.io/
 youtube: ''
 image: assets/img/card_demo.gif
+image_fit: contain
 official_link: https://arxiv.org/abs/2610.36539
 ---
