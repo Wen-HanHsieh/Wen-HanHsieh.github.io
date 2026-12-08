@@ -3,7 +3,7 @@ layout: default
 title: 'Seg the HAB: Language-Guided Geospatial Algae Bloom Reasoning and Segmentation'
 authors: <a href="https://www.linkedin.com/in/pattersonhsieh/">Patterson Hsieh</a>*, <a href="https://www.linkedin.com/in/jryeh/">Jerry Yeh</a>*, <a href="https://www.linkedin.com/in/mao-chi-he/">Mao-Chi He</a>*, <strong><a href="https://wen-hanhsieh.github.io/">Wen-Han Hsieh</a></strong>, <a href="https://elvishh77.github.io/">Elvis Hsieh</a>
 publication: NeurIPS 2025 Workshop on Tackling Climate Change with Machine Learning
-year: 2025.92
+year: 2025.49 # Sort immediately after LISAt in Selected Publications.
 pdf: https://arxiv.org/pdf/2510.18751
 code: ''
 project_page: https://patterson0128.github.io/hab.github.io/
