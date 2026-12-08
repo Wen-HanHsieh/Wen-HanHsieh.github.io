@@ -62,7 +62,7 @@
           <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/{{ pub.youtube | split: '=' | last }}" allowfullscreen></iframe>
         </div>
         {% elsif pub.image != '' %}
-        <img src="{{ pub.image }}" alt="Publication image" class="img-fluid rounded" style="max-height: 200px; object-fit: cover;">
+        <img src="{{ pub.image }}" alt="{{ pub.image_alt | default: 'Publication image' | escape }}" class="img-fluid rounded" style="max-height: 200px; object-fit: cover;">
         {% endif %}
       </div>
   

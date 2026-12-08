@@ -8,6 +8,7 @@ pdf: https://arxiv.org/pdf/2611.14834
 code: https://github.com/Wen-HanHsieh/hdh_real
 project_page: https://wen-hanhsieh.github.io/hdh/
 youtube: ''
-image: assets/img/hdh_teaser.webp
+image: assets/img/hdh_plushie_demo.gif
+image_alt: A Franka robot picks up a strawberry plushie and sets it on a blue plate.
 official_link: https://arxiv.org/abs/2611.14834
 ---
