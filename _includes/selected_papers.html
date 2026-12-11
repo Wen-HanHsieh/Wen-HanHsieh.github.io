@@ -28,14 +28,25 @@
   html[data-theme='dark'] .selected-publications .pubauthors a:hover {
     color: var(--global-hover-color);
   }
-  .selected-publications .pubinfo,
-  .selected-publications .pub-credit {
+  .selected-publications .pubinfo {
+    margin-top: 0.25rem;
     color: var(--global-text-color);
     opacity: 0.8;
     font-size: 0.875rem;
   }
-  .selected-publications .pubinfo {
-    margin-top: 0.25rem;
+  .selected-publications .pub-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin: 0 0 1rem;
+    padding: 0;
+    list-style: none;
+    font-size: 0.8rem;
+  }
+  .selected-publications .pub-legend li {
+    padding: 0.15rem 0.5rem;
+    border: 1px solid var(--global-divider-color);
+    border-radius: 0.25rem;
   }
   .selected-publications .pub-links {
     display: flex;
@@ -68,7 +79,11 @@
 
 <section class="publications selected-publications" aria-labelledby="selected-publications-heading">
   <h2 id="selected-publications-heading">Selected Publications</h2>
-  <p class="pub-credit">By default, * marks equal contribution (co-first authorship).</p>
+  <ul class="pub-legend" role="list" aria-label="Author credit symbols">
+    <li><strong>*</strong> Equal contribution</li>
+    <li><strong>†</strong> Equal advising</li>
+    <li><strong>‡</strong> Core contributor</li>
+  </ul>
 
   {% assign sticky_pubs = site.publications | where_exp: "item", "item.sticky" | sort: "year" | reverse %}
   {% assign non_sticky_pubs = site.publications | where_exp: "item", "item.sticky != true" | sort: "year" | reverse %}
@@ -85,9 +100,6 @@
           {% endif %}
         </h3>
         <div class="pubauthors">{{ pub.authors }}</div>
-        {% if pub.author_note %}
-          <div class="pub-credit">{{ pub.author_note | escape }}</div>
-        {% endif %}
         <div class="pubinfo">{{ pub.publication }}</div>
         <div class="pub-links">
           {% if pub.pdf and pub.pdf != '' %}
