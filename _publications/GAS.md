@@ -6,8 +6,7 @@ publication: arXiv preprint, 2026
 year: 2026.12
 pdf: https://arxiv.org/pdf/2612.17334
 project_page: https://generative-action-synthesis.github.io/
-video: assets/video/gas_packaging_preview.mp4
-image: assets/img/gas_packaging_poster.webp
+image: assets/img/gas_packaging_hd.gif
 image_alt: A robot packs a box, folds the flaps, tapes it closed, and applies a shipping label.
 official_link: https://arxiv.org/abs/2612.17334
 ---

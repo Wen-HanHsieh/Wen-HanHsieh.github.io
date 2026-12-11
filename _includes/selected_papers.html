@@ -62,7 +62,6 @@
     background: var(--global-code-bg-color);
   }
   .selected-publications .pub-preview > img,
-  .selected-publications .pub-preview > video,
   .selected-publications .pub-preview > iframe {
     display: block;
     width: 100%;
@@ -118,10 +117,6 @@
       {% if pub.youtube and pub.youtube != '' %}
         <div class="pub-preview">
           <iframe src="https://www.youtube.com/embed/{{ pub.youtube | split: '=' | last }}" title="{{ pub.title | escape }}" loading="lazy" allowfullscreen></iframe>
-        </div>
-      {% elsif pub.video and pub.video != '' %}
-        <div class="pub-preview">
-          <video src="{{ pub.video | relative_url }}" {% if pub.image and pub.image != '' %}poster="{{ pub.image | relative_url }}"{% endif %} aria-label="{{ pub.image_alt | default: pub.title | escape }}" controls autoplay muted loop playsinline preload="none"></video>
         </div>
       {% elsif pub.image and pub.image != '' %}
         <div class="pub-preview">
